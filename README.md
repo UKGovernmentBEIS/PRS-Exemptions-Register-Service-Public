@@ -49,7 +49,7 @@ The folder structure follows standards Salesforce repo structure with the bulk o
 └───scripts
 ```
 
-## Requirements and develoment flow:
+## Requirements and development flow:
 ### Requirements
 * Salesforce org with:
   * Experience Cloud
